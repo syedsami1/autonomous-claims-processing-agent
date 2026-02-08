@@ -1,0 +1,20 @@
+Policy Number: POL777888
+Policyholder Name: Mark Johnson
+Effective Dates: 01/01/2025 - 01/01/2026
+
+Incident Date: 05/12/2025
+Incident Time: 09:15 PM
+Location: 200 Market Street, Houston, TX
+Description: The accident appears staged and possibly fraud related.
+
+Claimant: Mark Johnson
+Third Parties: Unknown driver
+Contact Details: 555-000-1111
+
+Asset Type: Vehicle
+Asset ID: VIN555AAA222
+Estimated Damage: 30000
+
+Claim Type: property
+Attachments: Yes
+Initial Estimate: 30000

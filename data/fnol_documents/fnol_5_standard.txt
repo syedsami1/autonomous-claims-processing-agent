@@ -1,0 +1,20 @@
+Policy Number: POL111222
+Policyholder Name: David Brown
+Effective Dates: 01/01/2025 - 01/01/2026
+
+Incident Date: 07/15/2025
+Incident Time: 11:00 AM
+Location: 90 Lake View Road, Miami, FL
+Description: Vehicle damaged due to storm.
+
+Claimant: David Brown
+Third Parties: None
+Contact Details: 555-444-5555
+
+Asset Type: Vehicle
+Asset ID: VIN999CCC888
+Estimated Damage: 45000
+
+Claim Type: property
+Attachments: Yes
+Initial Estimate: 45000
